@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpindicators",
+  "version": "${version}",
+  "name": "PvP Indicators",
+  "description": "Trident charge and mace stun slam indicators around the crosshair.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.pvpind.PvpIndicators"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
